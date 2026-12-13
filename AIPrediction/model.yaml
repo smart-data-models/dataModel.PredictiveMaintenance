@@ -7,7 +7,7 @@ AIPrediction:
       x-ngsi:
         type: Property
     computedParameters:
-      description: ListProperty. List of computed parameters.
+      description: List of computed parameters.
       items:
         description: The computed parameter with its value.
         properties:
@@ -25,6 +25,8 @@ AIPrediction:
         x-ngsi:
           type: Property
       type: array
+      x-ngsi:
+        type: ListProperty
     country:
       description: The country where the prediction is relevant.
       type: string
@@ -37,13 +39,15 @@ AIPrediction:
       x-ngsi:
         type: Property
     exceededThreshold:
-      description: ListProperty. List of thresholds that have been exceeded.
+      description: List of thresholds that have been exceeded.
       items:
         description: The parameter whose threshold has been exceeded.
         type: string
         x-ngsi:
           type: Property
       type: array
+      x-ngsi:
+        type: ListProperty
     head:
       description: Head-related information.
       type: string
@@ -70,7 +74,7 @@ AIPrediction:
       x-ngsi:
         type: Property
     requiresComponent:
-      description: ListProperty. List of machine components required for the maintenance.
+      description: List of machine components required for the maintenance.
       items:
         description: Required machine components.
         format: uri
@@ -78,8 +82,10 @@ AIPrediction:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     requiresSkill:
-      description: ListProperty. Experience and tools required.
+      description: Experience and tools required.
       items:
         description: Technical skill description.
         format: uri
@@ -87,6 +93,8 @@ AIPrediction:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     runningTime:
       description: Running time in minutes.
       type: integer
@@ -120,7 +128,7 @@ AIPrediction:
     - interventionDuration
   type: object
   x-derived-from: ''
-  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2025 Contributors to Smart Data Models Program
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/blob/master/AIPrediction/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/AIPrediction/schema.json
   x-model-tags: maintenance

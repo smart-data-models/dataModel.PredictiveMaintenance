@@ -134,7 +134,7 @@ MachineComponent:
       x-ngsi:
         type: Property
     requiresSkill:
-      description: ListProperty. Experience and tools required.
+      description: Experience and tools required.
       items:
         description: Technical skill description.
         format: uri
@@ -142,6 +142,8 @@ MachineComponent:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     supplierID:
       description: Identify the Supplier - Contact and info.
       type: string
@@ -169,7 +171,7 @@ MachineComponent:
     - measurement
   type: object
   x-derived-from: ''
-  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2025 Contributors to Smart Data Models Program
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/blob/master/MachineComponent/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/schema.json
   x-model-tags: maintenance

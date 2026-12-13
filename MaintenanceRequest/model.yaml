@@ -29,13 +29,15 @@ MaintenanceRequest:
       x-ngsi:
         type: Property
     anomalyIndicator:
-      description: ListProperty. Technical information about the anomaly (Information on analysis).
+      description: Technical information about the anomaly (Information on analysis).
       items:
         description: Technical information about the anomaly (Information on analysis).
         type: string
         x-ngsi:
           type: Property
       type: array
+      x-ngsi:
+        type: ListProperty
     anomalyType:
       description: Class and Grade of anomaly (Classification referred to the maintenance).
       type: string
@@ -52,7 +54,7 @@ MaintenanceRequest:
       x-ngsi:
         type: Property
     hasConfiguration:
-      description: ListProperty. Machine description.
+      description: Machine description.
       items:
         description: List of components & options.
         format: uri
@@ -60,6 +62,8 @@ MaintenanceRequest:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     machineAddressLocation:
       description: Machine address (Factory address).
       type: string
@@ -77,15 +81,17 @@ MaintenanceRequest:
       x-ngsi:
         type: Property
     maintenanceRequired:
-      description: ListProperty. Maintenance Service description (List of activity).
+      description: Maintenance Service description (List of activity).
       items:
         description: Required maintenance activity.
         type: string
         x-ngsi:
           type: Property
       type: array
+      x-ngsi:
+        type: ListProperty
     requiresComponent:
-      description: ListProperty. List of machine components required for the maintenance.
+      description: List of machine components required for the maintenance.
       items:
         description: Required machine components.
         format: uri
@@ -93,8 +99,10 @@ MaintenanceRequest:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     requiresSkill:
-      description: ListProperty. List of technical abilities required.
+      description: List of technical abilities required.
       items:
         description: Technical skill description.
         format: uri
@@ -102,6 +110,8 @@ MaintenanceRequest:
         x-ngsi:
           type: Relationship
       type: array
+      x-ngsi:
+        type: ListProperty
     type:
       description: The type of the entity (MaintenanceRequest).
       type: string
@@ -120,7 +130,7 @@ MaintenanceRequest:
     - requiresComponent
   type: object
   x-derived-from: ''
-  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2025 Contributors to Smart Data Models Program
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/blob/master/MaintenanceRequest/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceRequest/schema.json
   x-model-tags: maintenance
