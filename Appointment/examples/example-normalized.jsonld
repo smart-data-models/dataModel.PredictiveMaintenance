@@ -5,8 +5,8 @@
     "id": "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/appointment01",
     "type": "Appointment",
     "externalKey": {
-        "type": "Property",
-        "value": [
+        "type": "ListProperty",
+        "valueList": [
             "F105024",
             "0000000000 970"
         ]

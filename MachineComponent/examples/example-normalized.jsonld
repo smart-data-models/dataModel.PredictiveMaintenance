@@ -14,11 +14,8 @@
     },
     "requiresSkill": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+        "valueList": [
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "supplierID": {
@@ -96,6 +93,6 @@
     },
     "deliveryCost": {
         "type": "Property",
-        "value": 15.50
+        "value": 15.5
     }
 }

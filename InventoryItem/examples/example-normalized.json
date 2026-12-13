@@ -2,35 +2,35 @@
     "id": "urn:ngsi-ld:dataModel.PredictiveMaintenance:InventoryItem:inventoryItem01",
     "type": "InventoryItem",
     "warehouseID": {
-        "type": "Property",
+        "type": "Text",
         "value": "0000"
     },
     "itemNumber": {
-        "type": "Property",
+        "type": "Text",
         "value": "1055.52395.191"
     },
     "name": {
-        "type": "Property",
+        "type": "Text",
         "value": "Fusibile SIEMENS 3NA3 807"
     },
     "physicalStock": {
-        "type": "Property",
+        "type": "Number",
         "value": 10
     },
     "researchName": {
-        "type": "Property",
+        "type": "Text",
         "value": "FusibileSIEMENS3NA38"
     },
     "site": {
-        "type": "Property",
+        "type": "Text",
         "value": "01"
     },
     "itemLocation": {
-        "type": "Property",
+        "type": "Text",
         "value": "SILO2/0027"
     },
     "netWeight": {
-        "type": "Property",
+        "type": "Number",
         "value": 0.13
     }
 }

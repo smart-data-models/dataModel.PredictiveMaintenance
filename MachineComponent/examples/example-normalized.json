@@ -2,32 +2,29 @@
     "id": "urn:ngsi-ld:dataModel.PredictiveMaintenance:MachineComponent:machineComponent01",
     "type": "MachineComponent",
     "componentSupplierID": {
-        "type": "Property",
+        "type": "Text",
         "value": "SUP12345"
     },
     "componentDescription": {
-        "type": "Property",
+        "type": "Text",
         "value": "High-Performance Motor with advanced features and link to supplier site."
     },
     "requiresSkill": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Property",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "supplierID": {
-        "type": "Property",
+        "type": "Text",
         "value": "SUP001"
     },
     "warehouseID": {
-        "type": "Property",
+        "type": "Text",
         "value": "WH001"
     },
     "locationInWarehouse": {
-        "type": "Property",
+        "type": "Text",
         "value": "Aisle 5, Shelf 3"
     },
     "numberOfPiecesAvailable": {
@@ -39,60 +36,36 @@
         "value": 20
     },
     "dateGuaranteedDelivery": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2023-12-31"
     },
     "measurement": {
-        "type": "Property",
+        "type": "StructuredValue",
         "value": {
             "height": {
-                "value": {
-                    "type": "Property",
-                    "value": 10.5
-                },
-                "unit": {
-                    "type": "Property",
-                    "value": "cm"
-                }
+                "value": 10.5,
+                "unit": "cm"
             },
             "width": {
-                "value": {
-                    "type": "Property",
-                    "value": 15.2
-                },
-                "unit": {
-                    "type": "Property",
-                    "value": "cm"
-                }
+                "value": 15.2,
+                "unit": "cm"
             },
             "length": {
-                "value": {
-                    "type": "Property",
-                    "value": 20.8
-                },
-                "unit": {
-                    "type": "Property",
-                    "value": "cm"
-                }
+                "value": 20.8,
+                "unit": "cm"
             },
             "weight": {
-                "value": {
-                    "type": "Property",
-                    "value": 5.5
-                },
-                "unit": {
-                    "type": "Property",
-                    "value": "kg"
-                }
+                "value": 5.5,
+                "unit": "kg"
             }
         }
     },
     "componentCost": {
-        "type": "Property",
+        "type": "Number",
         "value": 250.75
     },
     "deliveryCost": {
-        "type": "Property",
-        "value": 15.50
+        "type": "Number",
+        "value": 15.5
     }
 }

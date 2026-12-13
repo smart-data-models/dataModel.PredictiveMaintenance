@@ -2,34 +2,34 @@
     "id": "urn:ngsi-ld:dataModel.PredictiveMaintenance:Appointment:appointment01",
     "type": "Appointment",
     "externalKey": {
-        "type": "Property",
+        "type": "StructuredValue",
         "value": [
             "F105024",
             "0000000000 970"
         ]
     },
     "from": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2024-08-12"
     },
     "to": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2024-08-14"
     },
     "wholeDay": {
-        "type": "Property",
+        "type": "Boolean",
         "value": true
     },
     "recurring": {
-        "type": "Property",
+        "type": "Boolean",
         "value": false
     },
     "category": {
-        "type": "Property",
+        "type": "Text",
         "value": "808080"
     },
     "appointmentDescription": {
-        "type": "Property",
+        "type": "Text",
         "value": "EX_Ferie  NO PRESIDIO U-FORM"
     }
 }

@@ -6,16 +6,13 @@
         "value": "PRIMA Branch A"
     },
     "hasSkill": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Relationship",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "toolProvided": {
-        "type": "Text",
+        "type": "StructuredValue",
         "value": [
             "Multimeter",
             "Screwdriver Set",
@@ -31,7 +28,7 @@
         "value": "123 Main Street, Anytown, USA"
     },
     "calendar": {
-        "type": "Date",
+        "type": "StructuredValue",
         "value": [
             "2023-10-01",
             "2023-10-05",
@@ -39,7 +36,7 @@
         ]
     },
     "historicalService": {
-        "type": "Date",
+        "type": "StructuredValue",
         "value": [
             "2023-09-15",
             "2023-09-20",

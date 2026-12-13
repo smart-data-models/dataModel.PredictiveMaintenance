@@ -2,59 +2,53 @@
     "id": "urn:ngsi-ld:dataModel.PredictiveMaintenance:MaintenanceService:maintenanceService01",
     "type": "MaintenanceService",
     "machineID": {
-        "type": "Property",
+        "type": "Text",
         "value": "S/N123456789"
     },
     "customerID": {
-        "type": "Property",
+        "type": "Text",
         "value": "CUST001"
     },
     "machineAddressLocation": {
-        "type": "Property",
+        "type": "Text",
         "value": "123 Factory Street, Anytown, USA"
     },
     "hasConfiguration": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+            "MachineComponent:machineComponent01"
         ]
     },
     "anomalyType": {
-        "type": "Property",
+        "type": "Text",
         "value": "ClassA-Grade1"
     },
     "anomalyIndicator": {
-        "type": "Property",
+        "type": "StructuredValue",
         "value": [
             "High Temperature",
             "Unusual Vibration"
         ]
     },
     "maintenanceDeadline": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2023-10-20"
     },
     "maintenanceDateScheduled": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2023-10-19"
     },
     "maintenanceRequired": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
             "Replace ComponentA",
             "Lubricate ComponentB"
         ]
     },
     "requiresComponent": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+            "MachineComponent:machineComponent01"
         ]
     },
     "durationOfOperation": {
@@ -62,7 +56,7 @@
         "value": 4.5
     },
     "activityRequiredOfCustomer": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
             "Clear workstation",
             "Dispose of WIPs"

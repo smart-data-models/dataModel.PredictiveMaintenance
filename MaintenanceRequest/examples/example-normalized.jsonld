@@ -35,11 +35,8 @@
     },
     "hasConfiguration": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationshiup",
-                "id": "MachineComponent:machineComponent01"
-            }
+        "valueList": [
+            "MachineComponent:machineComponent01"
         ]
     },
     "anomalyType": {
@@ -48,7 +45,7 @@
     },
     "anomalyIndicator": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "High Temperature",
             "Unusual Vibration"
         ]
@@ -59,27 +56,21 @@
     },
     "maintenanceRequired": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "Replace ComponentA",
             "Lubricate ComponentB"
         ]
     },
     "requiresSkill": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+        "valueList": [
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "requiresComponent": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+        "valueList": [
+            "MachineComponent:machineComponent01"
         ]
     },
     "durationOfOperation": {

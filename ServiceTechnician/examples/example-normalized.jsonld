@@ -10,16 +10,13 @@
     },
     "hasSkill": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "object": "urn:ngsi-ld:dataModel.PredictiveMaintenance:MaintenanceSkill:maintenanceSkill01"
-            }
+        "valueList": [
+            "urn:ngsi-ld:dataModel.PredictiveMaintenance:MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "toolProvided": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "Multimeter",
             "Screwdriver Set",
             "Pliers Set"
@@ -34,16 +31,16 @@
         "value": "123 Main Street, Anytown, USA"
     },
     "calendar": {
-        "type": "Property",
-        "value": [
+        "type": "ListProperty",
+        "valueList": [
             "2023-10-01",
             "2023-10-05",
             "2023-10-10"
         ]
     },
     "historicalService": {
-        "type": "Property",
-        "value": [
+        "type": "ListProperty",
+        "valueList": [
             "2023-09-15",
             "2023-09-20",
             "2023-09-25"

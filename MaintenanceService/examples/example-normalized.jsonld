@@ -18,11 +18,8 @@
     },
     "hasConfiguration": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+        "valueList": [
+            "MachineComponent:machineComponent01"
         ]
     },
     "anomalyType": {
@@ -31,7 +28,7 @@
     },
     "anomalyIndicator": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "High Temperature",
             "Unusual Vibration"
         ]
@@ -46,18 +43,15 @@
     },
     "maintenanceRequired": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "Replace ComponentA",
             "Lubricate ComponentB"
         ]
     },
     "requiresComponent": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+        "valueList": [
+            "MachineComponent:machineComponent01"
         ]
     },
     "durationOfOperation": {
@@ -65,8 +59,8 @@
         "value": 4.5
     },
     "activityRequiredOfCustomer": {
-        "type": "Property",
-        "value": [
+        "type": "ListProperty",
+        "valueList": [
             "Clear workstation",
             "Dispose of WIPs"
         ]

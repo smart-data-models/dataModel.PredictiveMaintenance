@@ -26,146 +26,62 @@
     },
     "computedParameters": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param00"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param00",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param01"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param01",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param02"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param02",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param03"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param03",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param04"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param04",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param05"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param05",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param06"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param06",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param07"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 1.0
-                }
+                "name": "param07",
+                "value": 1.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param08"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param08",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param09"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 1.0
-                }
+                "name": "param09",
+                "value": 1.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param10"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 1.0
-                }
+                "name": "param10",
+                "value": 1.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param11"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param11",
+                "value": 0.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param12"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 1.0
-                }
+                "name": "param12",
+                "value": 1.0
             },
             {
-                "name": {
-                    "type": "Property",
-                    "value": "param13"
-                },
-                "value": {
-                    "type": "Property",
-                    "value": 0.0
-                }
+                "name": "param13",
+                "value": 0.0
             }
         ]
     },
@@ -178,8 +94,8 @@
         "value": 1
     },
     "exceededThreshold": {
-        "type": "Property",
-        "value": [
+        "type": "ListProperty",
+        "valueList": [
             "Param07",
             "Param09",
             "Param10",
@@ -196,20 +112,14 @@
     },
     "requiresSkill": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+        "valueList": [
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "requiresComponent": {
         "type": "ListProperty",
-        "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+        "valueList": [
+            "MachineComponent:machineComponent01"
         ]
     },
     "interventionDuration": {

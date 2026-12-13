@@ -2,85 +2,70 @@
     "id": "urn:ngsi-ld:dataModel.PredictiveMaintenance:MaintenanceRequest:maintenanceRequest01",
     "type": "MaintenanceRequest",
     "machineID": {
-        "type": "Property",
+        "type": "Text",
         "value": "S/N123456789"
     },
     "customerID": {
-        "type": "Property",
+        "type": "Text",
         "value": "CUST001"
     },
     "machineAddressLocation": {
-        "type": "Property",
+        "type": "Text",
         "value": "123 Factory Street, Anytown, USA"
     },
     "analysisDate": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2023-10-15"
     },
     "analysisTimeWindow": {
-        "type": "Property",
+        "type": "StructuredValue",
         "value": {
-            "from": {
-                "type": "Property",
-                "value": "2023-10-14"
-            },
-            "to": {
-                "type": "Property",
-                "value": "2023-10-14"
-            }
+            "from": "2023-10-14",
+            "to": "2023-10-14"
         }
     },
     "hasConfiguration": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+            "MachineComponent:machineComponent01"
         ]
     },
     "anomalyType": {
-        "type": "Property",
+        "type": "Text",
         "value": "ClassA-Grade1"
     },
     "anomalyIndicator": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
             "High Temperature",
             "Unusual Vibration"
         ]
     },
     "maintenanceDeadline": {
-        "type": "Property",
+        "type": "DateTime",
         "value": "2023-10-20"
     },
     "maintenanceRequired": {
-        "type": "Property",
+        "type": "StructuredValue",
         "value": [
             "Replace ComponentA",
             "Lubricate ComponentB"
         ]
     },
     "requiresSkill": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Property",
-                "id": "MaintenanceSkill:maintenanceSkill01"
-            }
+            "MaintenanceSkill:maintenanceSkill01"
         ]
     },
     "requiresComponent": {
-        "type": "ListProperty",
+        "type": "StructuredValue",
         "value": [
-            {
-                "type": "Relationship",
-                "id": "MachineComponent:machineComponent01"
-            }
+            "MachineComponent:machineComponent01"
         ]
     },
     "durationOfOperation": {
-        "type": "Property",
+        "type": "Number",
         "value": 4.5
     }
 }

@@ -18,7 +18,7 @@
     },
     "requiredTool": {
         "type": "ListProperty",
-        "value": [
+        "valueList": [
             "Wrench Set",
             "Socket Set",
             "OBD-II Scanner",
