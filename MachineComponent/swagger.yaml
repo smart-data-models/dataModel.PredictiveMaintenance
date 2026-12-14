@@ -1,52 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    MachineComponent: 
-      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/model.yaml#/MachineComponent"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/swagger.yaml
 info:
-  description:  |
-    Represent a component inside a machine or to be replaced
   title: MachineComponent
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - MachineComponent
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/examples/example-normalized.jsonld"
+  description: Represent a component inside a machine or to be replaced
+  version: 0.0.1
+externalDocs:
+  description: MachineComponent data model
+  url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/tree/master/MachineComponent
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getMachineComponentEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - MachineComponent
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/MachineComponent'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/machineComponent01
+                    type: MachineComponent
+                    componentSupplierID: SUP12345
+                    componentDescription: High-Performance Motor with advanced features and link to supplier site.
+                    requiresSkill:
+                    - MaintenanceSkill:maintenanceSkill01
+                    supplierID: SUP001
+                    warehouseID: WH001
+                    locationInWarehouse: Aisle 5, Shelf 3
+                    numberOfPiecesAvailable: 50
+                    numberOfPiecesOnDelivery: 20
+                    dateGuaranteedDelivery: '2023-12-31'
+                    measurement:
+                      height:
+                        value: 10.5
+                        unit: cm
+                      width:
+                        value: 15.2
+                        unit: cm
+                      length:
+                        value: 20.8
+                        unit: cm
+                      weight:
+                        value: 5.5
+                        unit: kg
+                    componentCost: 250.75
+                    deliveryCost: 15.5
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/machineComponent01
+                    type: MachineComponent
+                    componentSupplierID:
+                      type: Property
+                      value: SUP12345
+                    componentDescription:
+                      type: Property
+                      value: High-Performance Motor with advanced features and link to supplier site.
+                    requiresSkill:
+                      type: ListProperty
+                      valueList:
+                      - MaintenanceSkill:maintenanceSkill01
+                    supplierID:
+                      type: Property
+                      value: SUP001
+                    warehouseID:
+                      type: Property
+                      value: WH001
+                    locationInWarehouse:
+                      type: Property
+                      value: Aisle 5, Shelf 3
+                    numberOfPiecesAvailable:
+                      type: Property
+                      value: 50
+                    numberOfPiecesOnDelivery:
+                      type: Property
+                      value: 20
+                    dateGuaranteedDelivery:
+                      type: Property
+                      value: '2023-12-31'
+                    measurement:
+                      type: Property
+                      value:
+                        height:
+                          value:
+                            type: Property
+                            value: 10.5
+                          unit:
+                            type: Property
+                            value: cm
+                        width:
+                          value:
+                            type: Property
+                            value: 15.2
+                          unit:
+                            type: Property
+                            value: cm
+                        length:
+                          value:
+                            type: Property
+                            value: 20.8
+                          unit:
+                            type: Property
+                            value: cm
+                        weight:
+                          value:
+                            type: Property
+                            value: 5.5
+                          unit:
+                            type: Property
+                            value: kg
+                    componentCost:
+                      type: Property
+                      value: 250.75
+                    deliveryCost:
+                      type: Property
+                      value: 15.5
+components:
+  schemas:
+    MachineComponent:
+      $ref: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MachineComponent/model.yaml#/MachineComponent

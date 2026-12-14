@@ -1,52 +1,115 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    ServiceTechnician: 
-      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/model.yaml#/ServiceTechnician"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/swagger.yaml
 info:
-  description:  |
-    Represent a maintenance operator providing the service
   title: ServiceTechnician
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - ServiceTechnician
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/examples/example-normalized.jsonld"
+  description: Represent a maintenance operator providing the service
+  version: 0.0.1
+externalDocs:
+  description: ServiceTechnician data model
+  url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/tree/master/ServiceTechnician
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getServiceTechnicianEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - ServiceTechnician
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/ServiceTechnician'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    type: ServiceTechnician
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/serviceTechnician01
+                    organization: PRIMA Branch A
+                    hasSkill:
+                    - MaintenanceSkill:maintenanceSkillID
+                    toolProvided:
+                    - Multimeter
+                    - Screwdriver Set
+                    - Pliers Set
+                    geographicalArea: North Region
+                    referenceAddress: 123 Main Street, Anytown, USA
+                    calendar:
+                    - '2023-10-01'
+                    - '2023-10-05'
+                    - '2023-10-10'
+                    historicalService:
+                    - '2023-09-15'
+                    - '2023-09-20'
+                    - '2023-09-25'
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/serviceTechnician01
+                    type: ServiceTechnician
+                    organization:
+                      type: Property
+                      value: PRIMA Branch A
+                    hasSkill:
+                      type: ListProperty
+                      valueList:
+                      - urn:ngsi-ld:dataModel.PredictiveMaintenance:MaintenanceSkill:maintenanceSkill01
+                    toolProvided:
+                      type: ListProperty
+                      valueList:
+                      - Multimeter
+                      - Screwdriver Set
+                      - Pliers Set
+                    geographicalArea:
+                      type: Property
+                      value: North Region
+                    referenceAddress:
+                      type: Property
+                      value: 123 Main Street, Anytown, USA
+                    calendar:
+                      type: ListProperty
+                      valueList:
+                      - '2023-10-01'
+                      - '2023-10-05'
+                      - '2023-10-10'
+                    historicalService:
+                      type: ListProperty
+                      valueList:
+                      - '2023-09-15'
+                      - '2023-09-20'
+                      - '2023-09-25'
+components:
+  schemas:
+    ServiceTechnician:
+      $ref: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/ServiceTechnician/model.yaml#/ServiceTechnician
