@@ -1,52 +1,99 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Appointment: 
-      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/model.yaml#/Appointment"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/swagger.yaml
 info:
-  description:  |
-    Represent an scheduled appointment for the operator
   title: Appointment
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Appointment
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/examples/example-normalized.jsonld"
+  description: Represent an scheduled appointment for the operator
+  version: 0.0.1
+externalDocs:
+  description: Appointment data model
+  url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/tree/master/Appointment
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getAppointmentEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Appointment
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Appointment'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/appointment01
+                    type: Appointment
+                    externalKey:
+                    - F105024
+                    - 0000000000 970
+                    from: '2024-08-12'
+                    to: '2024-08-14'
+                    wholeDay: true
+                    recurring: false
+                    category: '808080'
+                    appointmentDescription: EX_Ferie  NO PRESIDIO U-FORM
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/appointment01
+                    type: Appointment
+                    externalKey:
+                      type: ListProperty
+                      valueList:
+                      - F105024
+                      - 0000000000 970
+                    from:
+                      type: Property
+                      value: '2024-08-12'
+                    to:
+                      type: Property
+                      value: '2024-08-14'
+                    wholeDay:
+                      type: Property
+                      value: true
+                    recurring:
+                      type: Property
+                      value: false
+                    category:
+                      type: Property
+                      value: '808080'
+                    appointmentDescription:
+                      type: Property
+                      value: EX_Ferie  NO PRESIDIO U-FORM
+components:
+  schemas:
+    Appointment:
+      $ref: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/Appointment/model.yaml#/Appointment

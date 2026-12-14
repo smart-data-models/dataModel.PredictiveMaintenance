@@ -1,52 +1,136 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    MaintenanceService: 
-      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/model.yaml#/MaintenanceService"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/swagger.yaml
 info:
-  description:  |
-    Represent a scheduled maintenance operation
   title: MaintenanceService
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - MaintenanceService
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/examples/example-normalized.jsonld"
+  description: Represent a scheduled maintenance operation
+  version: 0.0.1
+externalDocs:
+  description: MaintenanceService data model
+  url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/tree/master/MaintenanceService
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getMaintenanceServiceEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - MaintenanceService
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/MaintenanceService'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/maintenanceService01
+                    type: MaintenanceService
+                    machineID: S/N123456789
+                    customerID: CUST001
+                    machineAddressLocation: 123 Factory Street, Anytown, USA
+                    hasConfiguration:
+                    - MachineComponent:machineComponent01
+                    anomalyType: ClassA-Grade1
+                    anomalyIndicator:
+                    - High Temperature
+                    - Unusual Vibration
+                    maintenanceDeadline: '2023-10-20'
+                    maintenanceDateScheduled: '2023-10-19'
+                    maintenanceRequired:
+                    - Replace ComponentA
+                    - Lubricate ComponentB
+                    maintenanceOperator: ServiceTechnician:serviceTechnician01
+                    requiresComponent:
+                    - MachineComponent:machineComponent01
+                    durationOfOperation: 4.5
+                    activityRequiredOfCustomer:
+                    - Clear workstation
+                    - Dispose of WIPs
+                    costForecast: 1000
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/maintenanceService01
+                    type: MaintenanceService
+                    machineID:
+                      type: Property
+                      value: S/N123456789
+                    customerID:
+                      type: Property
+                      value: CUST001
+                    machineAddressLocation:
+                      type: Property
+                      value: 123 Factory Street, Anytown, USA
+                    hasConfiguration:
+                      type: ListProperty
+                      valueList:
+                      - MachineComponent:machineComponent01
+                    anomalyType:
+                      type: Property
+                      value: ClassA-Grade1
+                    anomalyIndicator:
+                      type: ListProperty
+                      valueList:
+                      - High Temperature
+                      - Unusual Vibration
+                    maintenanceDeadline:
+                      type: Property
+                      value: '2023-10-20'
+                    maintenanceDateScheduled:
+                      type: Property
+                      value: '2023-10-19'
+                    maintenanceRequired:
+                      type: ListProperty
+                      valueList:
+                      - Replace ComponentA
+                      - Lubricate ComponentB
+                    requiresComponent:
+                      type: ListProperty
+                      valueList:
+                      - MachineComponent:machineComponent01
+                    durationOfOperation:
+                      type: Property
+                      value: 4.5
+                    activityRequiredOfCustomer:
+                      type: ListProperty
+                      valueList:
+                      - Clear workstation
+                      - Dispose of WIPs
+                    costForecast:
+                      type: Property
+                      value: 1000
+components:
+  schemas:
+    MaintenanceService:
+      $ref: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceService/model.yaml#/MaintenanceService

@@ -7,7 +7,7 @@ Version: 0.0.1
 Represent a requested maintenance operation
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceRequest/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.PredictiveMaintenance/MaintenanceRequest/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.PredictiveMaintenance/blob/master/MaintenanceRequest/doc/spec.md)
 

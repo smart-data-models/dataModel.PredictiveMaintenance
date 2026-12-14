@@ -1,52 +1,99 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    InventoryItem: 
-      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/model.yaml#/InventoryItem"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/swagger.yaml
 info:
-  description:  |
-    Represent an item of the inventory inside a warehouse
   title: InventoryItem
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - InventoryItem
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/examples/example-normalized.jsonld"
+  description: Represent an item of the inventory inside a warehouse
+  version: 0.0.1
+externalDocs:
+  description: InventoryItem data model
+  url: https://github.com/smart-data-models/dataModel.PredictiveMaintenance/tree/master/InventoryItem
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getInventoryItemEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - InventoryItem
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/InventoryItem'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/examples/example.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/inventoryItem01
+                    type: InventoryItem
+                    warehouseID: '0000'
+                    itemNumber: 1055.52395.191
+                    name: Fusibile SIEMENS 3NA3 807
+                    physicalStock: 10
+                    researchName: FusibileSIEMENS3NA38
+                    site: '01'
+                    itemLocation: SILO2/0027
+                    netWeight: 0.13
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/examples/example-normalized.jsonld'
+                  value:
+                  - '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    id: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/inventoryItem01
+                    type: InventoryItem
+                    warehouseID:
+                      type: Property
+                      value: '0000'
+                    itemNumber:
+                      type: Property
+                      value: 1055.52395.191
+                    name:
+                      type: Property
+                      value: Fusibile SIEMENS 3NA3 807
+                    physicalStock:
+                      type: Property
+                      value: 10
+                    researchName:
+                      type: Property
+                      value: FusibileSIEMENS3NA38
+                    site:
+                      type: Property
+                      value: '01'
+                    itemLocation:
+                      type: Property
+                      value: SILO2/0027
+                    netWeight:
+                      type: Property
+                      value: 0.13
+components:
+  schemas:
+    InventoryItem:
+      $ref: https://smart-data-models.github.io/dataModel.PredictiveMaintenance/InventoryItem/model.yaml#/InventoryItem
